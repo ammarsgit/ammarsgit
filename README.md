@@ -1,44 +1,87 @@
-# 👨‍💻 Data + Software Engineer
+<h1 align="center">Ammar Deno</h1>
 
 <p align="center">
-  <a href="https://github.com/ammarsgit?tab=followers"><img src="https://img.shields.io/github/followers/ammarsgit?style=for-the-badge&logo=github&label=Followers" alt="GitHub followers" /></a>
-  <a href="https://github.com/ammarsgit/ammarsgit/stargazers"><img src="https://img.shields.io/github/stars/ammarsgit/ammarsgit?style=for-the-badge&logo=github&label=Stars" alt="Repository stars" /></a>
-  <a href="https://github.com/ammarsgit/ammarsgit/network/members"><img src="https://img.shields.io/github/forks/ammarsgit/ammarsgit?style=for-the-badge&logo=github&label=Forks" alt="Repository forks" /></a>
+  Software Engineering · Data Engineering · Machine Learning
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1200&color=22D3EE&center=true&vCenter=true&width=900&lines=Building+reliable+data+platforms;Designing+scalable+backend+systems;Shipping+automation+that+actually+helps" alt="Typing intro" />
+  <img src="https://img.shields.io/github/followers/ammarsgit?style=flat-square&logo=github&color=24292e" />
+  <img src="https://komarev.com/ghpvc/?username=ammarsgit&style=flat-square&color=24292e" />
 </p>
 
-I build reliable data products and production software systems — from ingestion pipelines and analytics to APIs and cloud services.
+---
 
-## ⚙️ What I Work On
-- Data engineering (ETL/ELT, orchestration, warehousing)
-- Backend engineering (APIs, distributed services, automation)
-- Developer tooling and platform reliability
+### About Me
 
-## 🧰 Core Stack
-`Python` `SQL` `Spark` `Airflow` `dbt` `Docker` `Kubernetes` `AWS`
+I'm a student and developer from Michigan with a strong interest in machine learning, data engineering, and backend development.
 
-## 🚀 Featured Releases
-> No public releases found yet for this repository. When you publish one, it will be linked here.
+I'm particularly interested in the intersection of machine learning and software engineering, especially how models can be integrated into real applications.
 
-- 📦 [View all releases](https://github.com/ammarsgit/ammarsgit/releases)
-- 🏷️ [Latest release](https://github.com/ammarsgit/ammarsgit/releases/latest)
+Outside of that, I enjoy automotive software, reverse engineering, and spending way too much time on side projects.
 
-## 📊 GitHub Stats
-<!-- Commits hidden via hide=contribs -->
+### Projects
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=ammarsgit&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## 🌐 Connect
-- GitHub: [@ammarsgit](https://github.com/ammarsgit)
-- Open to collaborating on data-heavy and backend-focused projects
+**[CryptOS](https://github.com/ammarsgit/CryptOS)**
+
+A custom Linux-based automotive infotainment system. Started because I wanted something better than the factory head unit in my 2013 Passat.
+
+`Python` `Linux` `GTK` `Buildroot`
+
+</td>
+<td width="50%" valign="top">
+
+**[GarageIQ](https://github.com/WSU-4110/GarageIQ)**
+
+An all-in-one platform for car enthusiasts to discover, manage, and track modifications for their vehicles.
+
+`Python` `SQL` `JavaScript`
+
+</td>
+</tr>
+</table>
+
+### Technologies
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=python,js,ts,lua,cpp&theme=dark" />
+
+**Infrastructure & Cloud**
+
+<img src="https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes,linux,git&theme=dark" />
+
+**Databases & Management**
+
+<img src="https://skillicons.dev/icons?i=mysql,postgres&theme=dark" />
+
+![SQL Server](https://img.shields.io/badge/Microsoft_SQL_Server-21262d?style=flat-square)
+![SSMS](https://img.shields.io/badge/SQL_Server_Management_Studio-21262d?style=flat-square)
+
+**Data Engineering**
+
+![Spark](https://img.shields.io/badge/Apache_Spark-21262d?style=flat-square&logo=apachespark)
+![Airflow](https://img.shields.io/badge/Apache_Airflow-21262d?style=flat-square&logo=apacheairflow)
+![dbt](https://img.shields.io/badge/dbt-21262d?style=flat-square&logo=dbt)
+
+### Areas of Interest
+
+- Machine Learning & Deep Learning
+- Data Engineering & Distributed Computing
+- Backend & Systems Programming
+- Automotive Software & Embedded Systems
+- Reverse Engineering
 
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:0ea5e9,100:6366f1&section=footer" alt="footer wave" />
+  <img width="40%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ammarsgit&layout=compact&theme=github_dark&hide_border=true" />
+  <img width="58%" src="https://streak-stats.demolab.com?user=ammarsgit&theme=github-dark-blue&hide_border=true" />
+</p>
+
+<p align="center">
+  <sub>Probably working on another side project.</sub>
 </p>
